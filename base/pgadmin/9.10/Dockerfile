@@ -1,4 +1,4 @@
-FROM python:3.13-slim
+FROM python:3.15.3-slim
 
 LABEL maintainer="Cycloctane <Cycloctane@octane.top>"
 
