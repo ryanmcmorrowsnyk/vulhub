@@ -1,4 +1,4 @@
-FROM python:3.7
+FROM python:3.15.3
 
 RUN set -ex \
     && apt-get update \
